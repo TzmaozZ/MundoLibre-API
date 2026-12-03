@@ -34,7 +34,7 @@ class PedidoController extends Controller
             'nombre_cliente' => 'required|string|max:120',
             'email_cliente' => 'required|email|max:150',
             'items' => 'required|array|min:1',
-            'items.*.libro_id' => 'required|integer|exists:libros,id',
+            'items.*.libro_id' => 'required|integer|distinct|exists:libros,id',
             'items.*.cantidad' => 'required|integer|min:1',
         ]);
 

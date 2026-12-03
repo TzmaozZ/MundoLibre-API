@@ -20,7 +20,7 @@ Herramienta utilizada: **Gemini** como apoyo al aprendizaje, estructuración del
 * **¿Qué partes del código fueron desarrolladas principalmente por ustedes?**
   La adaptación del proyecto al dominio de librería digital de MundoLibre, la configuración del entorno local, la ejecución de comandos Artisan, las pruebas manuales de cada endpoint en Postman y la revisión/defensa del funcionamiento.
 * **¿Qué errores o problemas encontraron en las respuestas generadas por IA?**
-  Hubo que adaptar la lógica de inventario físico al contexto de libros digitales, respetar el orden de creación de migraciones con claves foráneas y configurar los encabezados `Accept: application/json` en Postman para recibir respuestas JSON ante errores de validación.
+  Hubo que adaptar la lógica de inventario físico al contexto de libros digitales, respetar el orden de creación de migraciones con claves foráneas y configurar los encabezados `Accept: application/json` en Postman para recibir respuestas JSON ante errores de validación. Ademas de agregar la regla `distinct` en `PedidoController`, de esta manera evitamos que un mismo libro enviado duplicado en un pedido supere el stock disponible.
 * **¿Cómo verificaron que el código sugerido funcionaba correctamente?**
   Ejecutando `php artisan migrate:fresh` y probando cada ruta (`GET`, `POST`, `PUT`, `DELETE`) en Postman, verificando tanto respuestas exitosas (`200`/`201`) y persistencia en la base de datos como errores de validación (`422`/`404`).
 * **¿Qué conocimientos adquirieron durante el desarrollo?**
