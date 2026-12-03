@@ -15,6 +15,11 @@ API REST desarrollada con **PHP** y **Laravel** para gestionar categorías, libr
 * **Pedido** (`id`, `nombre_cliente`, `email_cliente`, `total`, `estado`): relación `hasMany` con `DetallePedido`.
 * **DetallePedido** (`id`, `pedido_id`, `libro_id`, `cantidad`, `precio_unitario`): relación `belongsTo` con `Pedido` y `belongsTo` con `Libro`.
 
+## Resumen de Endpoints
+* **Categorías:** `GET /api/categorias`, `POST /api/categorias`
+* **Libros:** `GET /api/libros`, `GET /api/libros/{id}`, `POST /api/libros`, `PUT/PATCH /api/libros/{id}`, `DELETE /api/libros/{id}`
+* **Pedidos:** `GET /api/pedidos`, `GET /api/pedidos/{id}`, `POST /api/pedidos`
+
 ## Pruebas en POSTMAN
 * Todas las peticiones utilizan los encabezados Accept: application/json y Content-Type: application/json.
 * Las pruebas realizadas en POSTMAN se encuentran en la carpeta /mundolibre-api/pruebas
